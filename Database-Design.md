@@ -1,12 +1,5 @@
 # Database design
-## SaleRecord
-
-| Field   |  Datatype | Example |
-|:-----------------:|-----------|---------|
-| SaleRecordNumber  | Int NOT NULL AUTO_INCREMENT | 14441 |
-| SaleDate          | DateTime NOT NULL           | '07-09-2020' |
-
-## Category
+## Categories
 
 | Field   |  Datatype | Example |
 |:-----------------:|-----------|---------|
@@ -14,7 +7,7 @@
 | CategoryName         | VARCHAR(100) NOT NULL   | 'Vitamins' |
 | CategoryDescription  | VARCHAR(300) | "Capsules specially designed for athletes" |
 
-## Product
+## Products
 
 | Field   |  Datatype | Example |
 |:-----------------:|-----------|---------|
@@ -24,7 +17,15 @@
 | Price	| DECIMAL(15,2) NOT NULL | "15.50" |
 | CategoryID	| Int NOT NULL AUTO_INCREMENT | 110 |
 
-## SaleRecordDetail
+## SaleRecords
+
+| Field   |  Datatype | Example |
+|:-----------------:|-----------|---------|
+| SaleRecordNumber  | Int NOT NULL AUTO_INCREMENT | 14441 |
+| SaleDate          | DateTime NOT NULL           | '07-09-2020' |
+
+
+## SaleRecordDetails
 
 | Field   |  Datatype | Example |
 |:-----------------:|-----------|---------|
