@@ -79,3 +79,7 @@ CREATE TABLE SaleRecordDetails (
 );
 ```
 
+# Database modification
+## Add a new record
+## Delete a record
+## Edit a record
