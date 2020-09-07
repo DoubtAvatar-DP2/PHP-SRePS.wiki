@@ -78,3 +78,4 @@ CREATE TABLE SaleRecordDetails (
     FOREIGN KEY(ProductNumber) REFERENCES Products(ProductNumber)
 );
 ```
+
