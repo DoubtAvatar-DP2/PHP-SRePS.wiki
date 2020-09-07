@@ -17,19 +17,19 @@
 | Price	| DECIMAL(15,2) NOT NULL | "15.50" |
 | CategoryID	| Int NOT NULL AUTO_INCREMENT | 110 |
 
-## SaleRecords
+## SalesRecords
 
 | Field   |  Datatype | Example |
 |:-----------------:|-----------|---------|
-| SaleRecordNumber  | Int NOT NULL AUTO_INCREMENT | 14441 |
-| SaleDate          | DateTime NOT NULL           | '07-09-2020' |
+| SalesRecordNumber  | Int NOT NULL AUTO_INCREMENT | 14441 |
+| SalesDate          | DateTime NOT NULL           | '07-09-2020' |
 
 
 ## SaleRecordDetails
 
 | Field   |  Datatype | Example |
 |:-----------------:|-----------|---------|
-| SaleRecordNumber | INT NOT NULL AUTO_INCREMENT | 45366 |
+| SalesRecordNumber | INT NOT NULL AUTO_INCREMENT | 45366 |
 | ProductNumber	| Int NOT NULL | 11995 |
 | QuotedPrice	| DECIMAL(15,2) NOT NULL | 15.50 |
 | QuantityOrdered | INT NOT NULL DEFAULT 0 | 3 | 
