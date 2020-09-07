@@ -34,4 +34,47 @@
 | QuotedPrice	| DECIMAL(15,2) NOT NULL | 15.50 |
 | QuantityOrdered | INT NOT NULL DEFAULT 0 | 3 | 
 
+# Database creation
 
+```SQL
+CREATE DATABASE PHPSalesRecords;
+
+use PHPSalesRecords;
+```
+
+```SQL
+CREATE TABLE Categories (
+    CategoryID int NOT NULL AUTO_INCREMENT,
+    CategoryName VARCHAR(100) NOT NULL,
+    CategoryDescription VARCHAR(300),
+    PRIMARY KEY(CategoryID)
+);
+
+CREATE TABLE Products (
+    ProductNumber int NOT NULL,
+    ProductName	VARCHAR(100) NOT NULL,
+    ProductDescription	VARCHAR(300),
+    Price	DECIMAL(15,2) NOT NULL,
+    CategoryID	Int NOT NULL AUTO_INCREMENT,
+    PRIMARY KEY(ProductNumber),
+    FOREIGN KEY(CategoryID) REFERENCES Categories(CategoryID)
+);
+
+CREATE TABLE SalesRecords (
+    SalesRecordNumber int NOT NULL AUTO_INCREMENT,
+    SalesDate	DateTime NOT NULL,
+
+    PRIMARY KEY(SalesRecordNumber)
+);
+
+CREATE TABLE SaleRecordDetails (
+    SalesRecordNumber INT NOT NULL AUTO_INCREMENT,
+    ProductNumber int NOT NULL,
+    QuotedPrice DECIMAL(15,2) NOT NULL,
+    QuantityOrdered INT NOT NULL DEFAULT 0,
+
+    PRIMARY KEY(SalesRecordNumber, ProductNumber),
+    FOREIGN KEY(SalesRecordNumber) REFERENCES SalesRecords(SalesRecordNumber),
+    FOREIGN KEY(ProductNumber) REFERENCES Products(ProductNumber)
+);
+```
