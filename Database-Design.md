@@ -80,6 +80,38 @@ CREATE TABLE SaleRecordDetails (
 ```
 
 # Database modification
-## Add a new record
+Start any SQL command with 
+```SQL
+use PHPSalesRecords;
+```
+
+## Add
+### New category
+```SQL
+INSERT INTO Categories
+(CategoryName, CategoryDescription)
+VALUES('Vitamins', 'Capsules specially designed for athletes')
+```
+
+### New product
+```SQL
+INSERT INTO Products 
+(ProductNumber, ProductName, ProductDescription, Price, CategoryID)
+VALUES(11995, 'A++ Probiotics 200 Capsules', 'Improve overall digestive functions', 15.50, 110)
+```
+
+### New SalesRecord
+```SQL
+INSERT INTO SalesRecords
+(SalesDate)
+values (convert(datetime,'18-06-12 10:34:09 PM',5));
+```
+
+### New SaleRecordDetail
+```SQL
+INSERT INTO SaleRecordDetails
+(SalesRecordNumber, ProductNumber, QuotedPrice, QuantityOrdered)
+values (45366, 11995, 15.50, 20)
+```
 ## Delete a record
 ## Edit a record
