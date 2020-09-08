@@ -34,6 +34,9 @@
 | QuotedPrice	| DECIMAL(15,2) NOT NULL | 15.50 |
 | QuantityOrdered | INT NOT NULL DEFAULT 0 | 3 | 
 
+# UML
+![DATABASE UML](https://raw.githubusercontent.com/DoubtAvatar-DP2/PHP-SRePS/master/wiki-media/DB-UML.png)
+
 # Database creation
 
 ```SQL
@@ -104,7 +107,7 @@ VALUES(11995, 'A++ Probiotics 200 Capsules', 'Improve overall digestive function
 ```SQL
 INSERT INTO SalesRecords
 (SalesDate)
-values (convert(datetime,'18-06-12 10:34:09 PM',5));
+values (STR_TO_DATE("2018-06-12 10:34:09", "%Y-%m-%d %H:%i:%s"));
 ```
 
 ### New SaleRecordDetail
