@@ -117,6 +117,14 @@ INSERT INTO SaleRecordDetails
 values (45366, 11995, 15.50, 20)
 ```
 ## Edit a record
+### Edit a sale record detail
+```SQL
+UPDATE SaleRecordDetails SET QuantityOrdered = 10 where SalesRecordNumber = 45366 and ProductNumber = 11995
+```
+
+### Edit a sales record
+```SQL
+UPDATE SalesRecords SET SalesDate = STR_TO_DATE("2018-06-12 10:34:09", "%Y-%m-%d %H:%i:%s") WHERE SalesRecordNumber = 1
 
 ## Delete a record
 
