@@ -80,7 +80,7 @@ CREATE TABLE SaleRecordDetails (
 ```
 
 # Database modification
-Start any SQL command with 
+Start any SQL command by specifying the table being used
 ```SQL
 use PHPSalesRecords;
 ```
@@ -113,5 +113,9 @@ INSERT INTO SaleRecordDetails
 (SalesRecordNumber, ProductNumber, QuotedPrice, QuantityOrdered)
 values (45366, 11995, 15.50, 20)
 ```
-## Delete a record
 ## Edit a record
+
+## Delete a record
+
+
+
