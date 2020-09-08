@@ -125,7 +125,7 @@ UPDATE SaleRecordDetails SET QuantityOrdered = 10 where SalesRecordNumber = 4536
 ### Edit a sales record
 ```SQL
 UPDATE SalesRecords SET SalesDate = STR_TO_DATE("2018-06-12 10:34:09", "%Y-%m-%d %H:%i:%s") WHERE SalesRecordNumber = 1
-
+```
 ## Delete a record
 
 
