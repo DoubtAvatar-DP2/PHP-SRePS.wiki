@@ -40,9 +40,9 @@
 # Database creation
 
 ```SQL
-CREATE DATABASE PHPSalesRecords;
+CREATE DATABASE SREPS;
 
-use PHPSalesRecords;
+use SREPS;
 ```
 
 ```SQL
