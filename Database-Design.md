@@ -66,7 +66,7 @@ CREATE TABLE Products (
 CREATE TABLE SalesRecords (
     SalesRecordNumber INT NOT NULL AUTO_INCREMENT,
     SalesDate	DateTime NOT NULL,
-
+    Comment     VARCHAR(200),
     PRIMARY KEY(SalesRecordNumber)
 );
 
